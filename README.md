@@ -1,4 +1,5 @@
 # Proyecto aplicado: reconstrucción tomográfica
+![Uploading image.png…]()
 
 Este repositorio contiene un notebook de Jupyter por ejercicio del proyecto de Métodos Computacionales. Los notebooks están preparados para ejecutarse de principio a fin de manera independiente.
 
