@@ -1,7 +1,26 @@
 # Proyecto aplicado: reconstrucción tomográfica
-![Uploading image.png…]()
 
-Este repositorio contiene un notebook de Jupyter por ejercicio del proyecto de Métodos Computacionales. Los notebooks están preparados para ejecutarse de principio a fin de manera independiente.
+**¿Cómo reconstruir una imagen a partir de mediciones tomadas desde distintas direcciones?** En este trabajo de Métodos Computacionales exploramos ese problema inverso mediante álgebra lineal, optimización y programación en Python.
+
+Partimos de una imagen sintética pequeña, simulamos las mediciones de los rayos y construimos el modelo `Ax = b`: la matriz `A` describe la adquisición, `b` contiene las mediciones y `x` representa la imagen que queremos recuperar. Después estudiamos cuándo la reconstrucción es única y qué ocurre al agregar ruido.
+
+## Qué exploramos
+
+- **Información y unicidad:** rango, espacio nulo y cantidad de direcciones de medición.
+- **Reconstrucción por mínimos cuadrados:** diferencia entre ajustar las mediciones y recuperar la imagen original.
+- **Optimización:** comparación de descenso por gradiente, Newton y la solución de referencia de NumPy.
+- **Ruido y regularización:** equilibrio entre reducir irregularidades y conservar bordes y detalles.
+- **Un problema de mayor escala:** reconstrucción de una imagen de **128 × 128 píxeles**, con **90 ángulos**, 16.470 mediciones y matrices dispersas.
+
+## Una muestra del trabajo
+
+![Comparación de reconstrucciones tomográficas con distintos valores de regularización](figuras/ejercicio_10_figura_04.png)
+
+*Al aumentar la regularización, la reconstrucción se suaviza: disminuyen las irregularidades, pero una penalización excesiva también puede borrar detalles. Comparación del ejercicio 10.*
+
+[Explorar el ejercicio 10](ejercicio_10.ipynb) · [Ver la consigna](TP_Metodos_Computacionales.pdf)
+
+Este repositorio contiene un notebook de Jupyter por ejercicio. Los notebooks están preparados para ejecutarse de principio a fin de manera independiente.
 
 ## Requisitos
 
